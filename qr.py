@@ -1,7 +1,7 @@
 import qrcode
 
 # URL of your project repository or document
-
+project_url = "https://github.com/TheDeveloper69k/AI-Code-Commentor.git"
 
 # Generate QR Code
 qr = qrcode.QRCode(

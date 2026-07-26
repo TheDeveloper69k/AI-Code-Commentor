@@ -54,8 +54,8 @@ The **AI Code Commenter** is an intelligent Python tool that generates meaningfu
 ### **1️⃣ Clone the Repository**  
 
 ```bash  
-
-cd AI-CODE-COMMENTATOR  
+git clone https://github.com/TheDeveloper69k/AI-Code-Commentor.git  
+cd AI-Code-Commentor  
 ```
 
 ### **2️⃣ Install Dependencies**  
@@ -118,11 +118,7 @@ python main.py
 
 leader - **Hiten kashyap** *(https://github.com/TheDeveloper69k)*
 
-
-
 **Gurleen singh**
-
-
 
 ---  
 
