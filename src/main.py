@@ -1,6 +1,9 @@
- 
+
 import sys
 import os
+
+if sys.stdout.encoding != "utf-8":
+    sys.stdout.reconfigure(encoding="utf-8")
 
 # Ensure 'src' is recognized as a package
 # sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))

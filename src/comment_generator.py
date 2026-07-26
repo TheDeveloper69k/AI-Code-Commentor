@@ -17,7 +17,7 @@ genai.configure(api_key=GEMINI_API_KEY)
 
 def generate_comments(code_snippet):
     """Uses Google Gemini AI to generate comments for Python code."""
-    model = genai.GenerativeModel("gemini-1.5-pro")
+    model = genai.GenerativeModel("gemini-flash-latest")
     response = model.generate_content(f"Analyze the given Python code and generate clear, beginner-friendly comments. Explain the purpose of each function, variable, and logic in a concise yet informative way. Use inline comments for key operations and docstrings for functions and classes. Ensure readability, avoid redundancy, and follow best coding practices \n\n{code_snippet}")
     return response.text
 

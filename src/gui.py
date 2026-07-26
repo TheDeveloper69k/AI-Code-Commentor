@@ -2,13 +2,14 @@ import sys
 import os
 import streamlit as st
 import time
-from comment_generator import generate_comments
 
 # Add project root to Python path
 current_directory = os.path.dirname(__file__)
 parent_directory = os.path.join(current_directory, "..")
 absolute_parent_directory = os.path.abspath(parent_directory)
 sys.path.append(absolute_parent_directory)
+
+from src.comment_generator import generate_comments
 
 # Streamlit UI Configuration
 st.set_page_config(page_title="AI Code Commenter", page_icon="📝", layout="centered")
